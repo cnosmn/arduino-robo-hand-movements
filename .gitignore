@@ -1,0 +1,27 @@
+# Arduino IDE
+.ino.cpp
+.ino.eep
+.ino.elf
+.ino.hex
+*.ino.cache/
+
+# Build files
+build/
+*.o
+*.a
+*.d
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+*.swp
+*.swo
+*~
+
+# Backup files
+*.bak
+*.backup
+
